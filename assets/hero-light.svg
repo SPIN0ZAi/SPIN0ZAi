@@ -1,0 +1,175 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-label="Soulaimane Ben Louaret — SPIN0ZAi GitHub Profile">
+  <defs>
+    <linearGradient id="bg_light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8F8FA"/>
+      <stop offset="58%" stop-color="#F1F1F4"/>
+      <stop offset="100%" stop-color="#E7E7EC"/>
+    </linearGradient>
+
+    <radialGradient id="horizonGlow_light" cx="80%" cy="62%" r="44%">
+      <stop offset="0%" stop-color="#D90429" stop-opacity="0.22"/>
+      <stop offset="48%" stop-color="#F3D1D6" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#F8F8FA" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="leftGlow_light" cx="22%" cy="38%" r="42%">
+      <stop offset="0%" stop-color="#D90429" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#F8F8FA" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="towerFront_light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E4E4E9"/>
+      <stop offset="100%" stop-color="#C9C9D2" stop-opacity="0.92"/>
+    </linearGradient>
+
+    <pattern id="scan_light" width="4" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="4" y2="0" stroke="#000000" stroke-opacity="0.018" stroke-width="1"/>
+    </pattern>
+
+    <clipPath id="cardClip_light">
+      <rect x="0.5" y="0.5" width="879" height="259" rx="12"/>
+    </clipPath>
+
+    <filter id="softRedGlow_light" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <style>
+      .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+      .led { animation: ledPulse 2.6s ease-in-out infinite; }
+      .cursor { animation: blink 1.15s steps(2, start) infinite; }
+      .tower { animation: towerGlow 5.5s ease-in-out infinite; }
+      .orb1 { transform-origin: 708px 128px; animation: orbFloatA 6.2s ease-in-out infinite; }
+      .orb2 { transform-origin: 708px 128px; animation: orbFloatB 7.8s ease-in-out infinite; }
+      .orb3 { transform-origin: 708px 128px; animation: orbFloatC 5.4s ease-in-out infinite; }
+      .orb4 { transform-origin: 708px 128px; animation: orbFloatD 8.6s ease-in-out infinite; }
+      @keyframes ledPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes towerGlow {
+        0%, 100% { opacity: 0.90; }
+        50% { opacity: 1; }
+      }
+      @keyframes orbFloatA {
+        0%, 100% { transform: translate(0px, 0px); opacity: 0.95; }
+        50% { transform: translate(10px, -9px); opacity: 0.55; }
+      }
+      @keyframes orbFloatB {
+        0%, 100% { transform: translate(0px, 0px); opacity: 0.65; }
+        50% { transform: translate(-12px, 8px); opacity: 0.95; }
+      }
+      @keyframes orbFloatC {
+        0%, 100% { transform: translate(0px, 0px); opacity: 0.80; }
+        50% { transform: translate(8px, 7px); opacity: 0.35; }
+      }
+      @keyframes orbFloatD {
+        0%, 100% { transform: translate(0px, 0px); opacity: 0.50; }
+        50% { transform: translate(-7px, -11px); opacity: 0.90; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip_light)">
+    <!-- Base obsidian / satin silver canvas -->
+    <rect width="880" height="260" fill="url(#bg_light)"/>
+    <rect width="880" height="260" fill="url(#horizonGlow_light)"/>
+    <rect width="880" height="260" fill="url(#leftGlow_light)"/>
+
+    <!-- Subtle PS2-era giant outlined watermark (mirrors portfolio hero outline text) -->
+    <text x="36" y="196" class="sans" font-size="112" font-weight="900" letter-spacing="6"
+          fill="none" stroke="#111114" stroke-opacity="0.045" stroke-width="1.3">SPIN0ZAi</text>
+
+    <!-- Ultra-subtle CRT scanlines -->
+    <rect width="880" height="260" fill="url(#scan_light)"/>
+
+    <!-- Right stage: PS2 perspective grid + 12-month monolith towers + orbiting orbs -->
+    <g><line x1="563.7" y1="170" x2="852.0" y2="170" stroke="#950101" stroke-opacity="0.10" stroke-width="0.7"/><line x1="558.7" y1="182" x2="852.0" y2="182" stroke="#950101" stroke-opacity="0.17" stroke-width="0.7"/><line x1="553.2" y1="195" x2="852.0" y2="195" stroke="#950101" stroke-opacity="0.21" stroke-width="0.7"/><line x1="547.7" y1="208" x2="852.0" y2="208" stroke="#950101" stroke-opacity="0.13" stroke-width="0.7"/><line x1="560.0" y1="212" x2="610.0" y2="162" stroke="#950101" stroke-opacity="0.11" stroke-width="0.65"/><line x1="608.0" y1="212" x2="638.0" y2="162" stroke="#950101" stroke-opacity="0.11" stroke-width="0.65"/><line x1="656.0" y1="212" x2="666.0" y2="162" stroke="#950101" stroke-opacity="0.11" stroke-width="0.65"/><line x1="704.0" y1="212" x2="694.0" y2="162" stroke="#950101" stroke-opacity="0.11" stroke-width="0.65"/><line x1="752.0" y1="212" x2="722.0" y2="162" stroke="#950101" stroke-opacity="0.11" stroke-width="0.65"/><line x1="800.0" y1="212" x2="750.0" y2="162" stroke="#950101" stroke-opacity="0.11" stroke-width="0.65"/><line x1="848.0" y1="212" x2="778.0" y2="162" stroke="#950101" stroke-opacity="0.11" stroke-width="0.65"/></g>
+
+    <!-- Soft tilted orbital ring around the monoliths -->
+    <ellipse cx="708" cy="128" rx="126" ry="26" transform="rotate(-11 708 128)"
+             fill="none" stroke="#A1A1AA" stroke-opacity="0.28"
+             stroke-width="0.8" stroke-dasharray="3 5"/>
+
+    <!-- Vertical subtle divider separating identity & BIOS visualizer -->
+    <line x1="546" y1="30" x2="546" y2="206" stroke="#D4D4D8" stroke-opacity="0.7" stroke-dasharray="2 5" stroke-width="1"/>
+
+    <!-- Monolith towers (height = real monthly GitHub contributions) -->
+    <g><g class="tower" style="animation-delay:0.00s"><polygon points="591.5,151.8 595.7,148.4 595.7,175.1 591.5,178.5" fill="#B4B4BF" stroke="#9CA3AF" stroke-opacity="0.25" stroke-width="0.5"/><rect x="580.0" y="151.8" width="11.5" height="26.7" fill="url(#towerFront_light)" stroke="#9CA3AF" stroke-opacity="0.42" stroke-width="0.65"/><polygon points="580.0,151.8 584.2,148.4 595.7,148.4 591.5,151.8" fill="#F8F8FA" fill-opacity="0.61"/><line x1="582.4" y1="153.8" x2="582.4" y2="176.5" stroke="#111114" stroke-opacity="0.19" stroke-width="0.8"/></g><g class="tower" style="animation-delay:0.35s"><polygon points="612.0,159.8 616.2,156.4 616.2,180.6 612.0,184.0" fill="#B4B4BF" stroke="#9CA3AF" stroke-opacity="0.25" stroke-width="0.5"/><rect x="600.5" y="159.8" width="11.5" height="24.2" fill="url(#towerFront_light)" stroke="#9CA3AF" stroke-opacity="0.42" stroke-width="0.65"/><polygon points="600.5,159.8 604.7,156.4 616.2,156.4 612.0,159.8" fill="#F8F8FA" fill-opacity="0.60"/></g><g class="tower" style="animation-delay:0.70s"><polygon points="632.5,108.0 636.7,104.6 636.7,186.1 632.5,189.5" fill="#B4B4BF" stroke="#9CA3AF" stroke-opacity="0.25" stroke-width="0.5"/><rect x="621.0" y="108.0" width="11.5" height="81.5" fill="url(#towerFront_light)" stroke="#9CA3AF" stroke-opacity="0.42" stroke-width="0.65"/><polygon points="621.0,108.0 625.2,104.6 636.7,104.6 632.5,108.0" fill="#D90429" fill-opacity="0.92"/><line x1="623.4" y1="110.0" x2="623.4" y2="187.5" stroke="#B91C1C" stroke-opacity="0.37" stroke-width="0.8"/></g><g class="tower" style="animation-delay:1.05s"><polygon points="653.0,144.7 657.2,141.3 657.2,175.1 653.0,178.5" fill="#B4B4BF" stroke="#9CA3AF" stroke-opacity="0.25" stroke-width="0.5"/><rect x="641.5" y="144.7" width="11.5" height="33.8" fill="url(#towerFront_light)" stroke="#9CA3AF" stroke-opacity="0.42" stroke-width="0.65"/><polygon points="641.5,144.7 645.7,141.3 657.2,141.3 653.0,144.7" fill="#F8F8FA" fill-opacity="0.64"/><line x1="643.9" y1="146.7" x2="643.9" y2="176.5" stroke="#111114" stroke-opacity="0.21" stroke-width="0.8"/></g><g class="tower" style="animation-delay:1.40s"><polygon points="673.5,169.4 677.7,166.0 677.7,180.6 673.5,184.0" fill="#B4B4BF" stroke="#9CA3AF" stroke-opacity="0.25" stroke-width="0.5"/><rect x="662.0" y="169.4" width="11.5" height="14.6" fill="url(#towerFront_light)" stroke="#9CA3AF" stroke-opacity="0.42" stroke-width="0.65"/><polygon points="662.0,169.4 666.2,166.0 677.7,166.0 673.5,169.4" fill="#F8F8FA" fill-opacity="0.56"/></g><g class="tower" style="animation-delay:1.75s"><polygon points="694.0,177.5 698.2,174.1 698.2,186.1 694.0,189.5" fill="#B4B4BF" stroke="#9CA3AF" stroke-opacity="0.25" stroke-width="0.5"/><rect x="682.5" y="177.5" width="11.5" height="12.0" fill="url(#towerFront_light)" stroke="#9CA3AF" stroke-opacity="0.42" stroke-width="0.65"/><polygon points="682.5,177.5 686.7,174.1 698.2,174.1 694.0,177.5" fill="#F8F8FA" fill-opacity="0.55"/></g><g class="tower" style="animation-delay:2.10s"><polygon points="714.5,166.5 718.7,163.1 718.7,175.1 714.5,178.5" fill="#B4B4BF" stroke="#9CA3AF" stroke-opacity="0.25" stroke-width="0.5"/><rect x="703.0" y="166.5" width="11.5" height="12.0" fill="url(#towerFront_light)" stroke="#9CA3AF" stroke-opacity="0.42" stroke-width="0.65"/><polygon points="703.0,166.5 707.2,163.1 718.7,163.1 714.5,166.5" fill="#F8F8FA" fill-opacity="0.55"/></g><g class="tower" style="animation-delay:2.45s"><polygon points="735.0,172.0 739.2,168.6 739.2,180.6 735.0,184.0" fill="#B4B4BF" stroke="#9CA3AF" stroke-opacity="0.25" stroke-width="0.5"/><rect x="723.5" y="172.0" width="11.5" height="12.0" fill="url(#towerFront_light)" stroke="#9CA3AF" stroke-opacity="0.42" stroke-width="0.65"/><polygon points="723.5,172.0 727.7,168.6 739.2,168.6 735.0,172.0" fill="#F8F8FA" fill-opacity="0.55"/></g><g class="tower" style="animation-delay:2.80s"><polygon points="755.5,152.8 759.7,149.4 759.7,186.1 755.5,189.5" fill="#B4B4BF" stroke="#9CA3AF" stroke-opacity="0.25" stroke-width="0.5"/><rect x="744.0" y="152.8" width="11.5" height="36.7" fill="url(#towerFront_light)" stroke="#9CA3AF" stroke-opacity="0.42" stroke-width="0.65"/><polygon points="744.0,152.8 748.2,149.4 759.7,149.4 755.5,152.8" fill="#F8F8FA" fill-opacity="0.65"/><line x1="746.4" y1="154.8" x2="746.4" y2="187.5" stroke="#111114" stroke-opacity="0.22" stroke-width="0.8"/></g><g class="tower" style="animation-delay:3.15s"><polygon points="776.0,104.5 780.2,101.1 780.2,175.1 776.0,178.5" fill="#B4B4BF" stroke="#9CA3AF" stroke-opacity="0.25" stroke-width="0.5"/><rect x="764.5" y="104.5" width="11.5" height="74.0" fill="url(#towerFront_light)" stroke="#9CA3AF" stroke-opacity="0.42" stroke-width="0.65"/><polygon points="764.5,104.5 768.7,101.1 780.2,101.1 776.0,104.5" fill="#D90429" fill-opacity="0.92"/><line x1="766.9" y1="106.5" x2="766.9" y2="176.5" stroke="#B91C1C" stroke-opacity="0.35" stroke-width="0.8"/></g><g class="tower" style="animation-delay:3.50s"><polygon points="796.5,88.0 800.7,84.6 800.7,180.6 796.5,184.0" fill="#B4B4BF" stroke="#9CA3AF" stroke-opacity="0.25" stroke-width="0.5"/><rect x="785.0" y="88.0" width="11.5" height="96.0" fill="url(#towerFront_light)" stroke="#9CA3AF" stroke-opacity="0.42" stroke-width="0.65"/><polygon points="785.0,88.0 789.2,84.6 800.7,84.6 796.5,88.0" fill="#D90429" fill-opacity="0.92"/><line x1="787.4" y1="90.0" x2="787.4" y2="182.0" stroke="#B91C1C" stroke-opacity="0.42" stroke-width="0.8"/></g><g class="tower" style="animation-delay:3.85s"><polygon points="817.0,129.7 821.2,126.3 821.2,186.1 817.0,189.5" fill="#B4B4BF" stroke="#9CA3AF" stroke-opacity="0.25" stroke-width="0.5"/><rect x="805.5" y="129.7" width="11.5" height="59.8" fill="url(#towerFront_light)" stroke="#9CA3AF" stroke-opacity="0.42" stroke-width="0.65"/><polygon points="805.5,129.7 809.7,126.3 821.2,126.3 817.0,129.7" fill="#F8F8FA" fill-opacity="0.75"/><line x1="807.9" y1="131.7" x2="807.9" y2="187.5" stroke="#111114" stroke-opacity="0.30" stroke-width="0.8"/></g></g>
+
+    <!-- Orbiting memory-card orbs -->
+    <g>
+      <circle class="orb1" cx="624" cy="96" r="3.4" fill="#D90429" filter="url(#softRedGlow_light)"/>
+      <circle class="orb2" cx="766" cy="76" r="2.4" fill="#3F3F46"/>
+      <circle class="orb3" cx="814" cy="126" r="2.8" fill="#D90429"/>
+      <circle class="orb4" cx="688" cy="64" r="1.9" fill="#3F3F46"/>
+      <circle class="orb2" cx="604" cy="142" r="1.7" fill="#3F3F46"/>
+    </g>
+
+    <!-- Stage micro-caption -->
+    <text x="840" y="213" text-anchor="end" class="mono" font-size="8.4" letter-spacing="1.4"
+          fill="#71717A">12-MO ACTIVITY // 2026-12</text>
+    <text x="840" y="42" text-anchor="end" class="mono" font-size="8.5" letter-spacing="1.6"
+          fill="#71717A">EMOTION ENGINE</text>
+    <line x1="744" y1="48" x2="840" y2="48" stroke="#D90429" stroke-opacity="0.45" stroke-width="0.9"/>
+
+    <!-- Left stage: Portfolio Identity -->
+    <!-- Eyebrow pill -->
+    <circle class="led" cx="42" cy="40" r="3.2" fill="#D90429" filter="url(#softRedGlow_light)"/>
+    <text x="54" y="43.5" class="mono" font-size="10.2" font-weight="600" letter-spacing="1.8"
+          fill="#52525B">// MEMORY CARD SLOT 1  ·  SCPH-2026</text>
+
+    <!-- Primary Name -->
+    <text x="38" y="96" class="sans" font-size="33" font-weight="800" letter-spacing="0.4"
+          fill="#111114">SOULAIMANE</text>
+    <text x="38" y="130" class="sans" font-size="33" font-weight="800" letter-spacing="0.4"
+          fill="#111114">BEN LOUARET</text>
+
+    <!-- Hero tagline with signature portfolio Red Crop-Box -->
+    <g transform="translate(38, 166)">
+      <text x="0" y="0" class="sans" font-size="19" font-weight="700" fill="#111114">Building</text>
+
+      <!-- Red Crop Box around "systems" -->
+      <rect x="81" y="-21" width="90" height="29" fill="#D90429" fill-opacity="0.06"
+            stroke="#D90429" stroke-width="1.2"/>
+      <!-- 4 corner anchor nodes -->
+      <rect x="78.5" y="-23.5" width="4.5" height="4.5" fill="#D90429"/>
+      <rect x="168.5" y="-23.5" width="4.5" height="4.5" fill="#D90429"/>
+      <rect x="78.5" y="5.5" width="4.5" height="4.5" fill="#D90429"/>
+      <rect x="168.5" y="5.5" width="4.5" height="4.5" fill="#D90429"/>
+      <text x="126" y="-0.5" text-anchor="middle" class="sans" font-size="18.5" font-weight="800"
+            fill="#D90429">systems</text>
+
+      <text x="180" y="0" class="sans" font-size="19" font-weight="700" fill="#111114">&amp; web apps</text>
+      <rect class="cursor" x="292" y="-14" width="5" height="15" rx="0.8" fill="#D90429" fill-opacity="0.85"/>
+    </g>
+
+    <!-- Subtitle & Stack -->
+    <text x="40" y="198" class="mono" font-size="10.8" fill="#52525B">3rd-Year Computer Engineering · UCLM ESII Albacete</text>
+    <text x="40" y="213" class="mono" font-size="9.6" letter-spacing="0.4" fill="#71717A">Rust  ·  C#  ·  TypeScript  ·  Python  ·  RISC-V</text>
+
+    <!-- Bottom status strip -->
+    <line x1="38" y1="226" x2="842" y2="226" stroke="#D4D4D8" stroke-dasharray="3 4" stroke-width="1"/>
+    <circle cx="43" cy="242" r="2.6" fill="#D90429"/>
+    <text x="53" y="245.5" class="mono" font-size="9.0" font-weight="600" letter-spacing="1.2"
+          fill="#52525B">OPEN TO 2026/27 INTERNSHIPS &amp; SYSTEMS ROLES</text>
+
+    <g fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.78"><polygon points="670.5,238.6 674.2,244.9 666.8,244.9" stroke="#52525B"/><circle cx="687.5" cy="242.0" r="3.1" stroke="#D90429"/><path d="M701.8,239.3 L707.2,244.7 M707.2,239.3 L701.8,244.7" stroke="#52525B"/><rect x="718.8" y="239.3" width="5.4" height="5.4" stroke="#52525B"/></g>
+
+    <!-- Signature 3x3 Dot Matrix (top-left of footer right side) -->
+    <g><circle cx="824.0" cy="236.0" r="1.55" fill="#D90429"/><circle cx="829.6" cy="236.0" r="1.55" fill="#950101"/><circle cx="835.2" cy="236.0" r="1.55" fill="#D4D4D8"/><circle cx="824.0" cy="241.6" r="1.55" fill="#950101"/><circle cx="829.6" cy="241.6" r="1.55" fill="#D90429"/><circle cx="835.2" cy="241.6" r="1.55" fill="#950101"/><circle cx="824.0" cy="247.2" r="1.55" fill="#D4D4D8"/><circle cx="829.6" cy="247.2" r="1.55" fill="#950101"/><circle cx="835.2" cy="247.2" r="1.55" fill="#D90429"/></g>
+  </g>
+
+  <!-- Crisp frame border & corner registration brackets -->
+  <rect x="0.5" y="0.5" width="879" height="259" rx="12" fill="none" stroke="#D4D4D8" stroke-width="1.2"/>
+  <g fill="none" stroke="#D90429" stroke-width="1.25" stroke-opacity="0.45" stroke-linecap="square"><path d="M10,20 V10 H20"/><path d="M860,10 H870 V20"/><path d="M10,240 V250 H20"/><path d="M860,250 H870 V240"/></g>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="24" viewBox="0 0 880 24" role="presentation">
+  <line x1="4" y1="12" x2="394" y2="12" stroke="#3D0000" stroke-width="1" stroke-dasharray="4 5"/>
+  <g fill="none" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.72"><polygon points="413.0,8.5 416.8,15.0 409.2,15.0" stroke="#71717A"/><circle cx="431.0" cy="12.0" r="3.2" stroke="#FF0000"/><path d="M446.2,9.2 L451.8,14.8 M451.8,9.2 L446.2,14.8" stroke="#71717A"/><rect x="464.2" y="9.2" width="5.6" height="5.6" stroke="#71717A"/></g>
+  <line x1="486" y1="12" x2="876" y2="12" stroke="#3D0000" stroke-width="1" stroke-dasharray="4 5"/>
+</svg>
