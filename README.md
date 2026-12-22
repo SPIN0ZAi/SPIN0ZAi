@@ -37,7 +37,7 @@
   <tr>
     <td width="50%" valign="top">
       <p>
-        <sub><code>SAVE 01 · SYSTEMS</code> &nbsp;&bull;&nbsp; <b><!-- AUTO:STAR:nup-extractor -->92★<!-- /AUTO:STAR:nup-extractor --></b></sub><br/>
+        <sub><code>SAVE 01 · SYSTEMS</code> &nbsp;&bull;&nbsp; <b><!-- AUTO:STAR:nup-extractor -->91★<!-- /AUTO:STAR:nup-extractor --></b></sub><br/>
         <b><a href="https://github.com/SPIN0ZAi/nup-extractor">nup-extractor</a></b>
       </p>
       <p>Native Windows &amp; Linux desktop tool to extract, inspect, verify, browse, and repack Nintendo Switch 1 &amp; 2 <code>.nup</code> game archives (Base, Updates, DLC).</p>
@@ -124,5 +124,5 @@
 </p>
 
 <p align="center">
-  <sub><code>SCPH-2026</code> &nbsp;&middot;&nbsp; Open to software engineering internships &amp; systems roles &nbsp;&middot;&nbsp; Last synced <code><!-- AUTO:UPDATED -->2026-12-21<!-- /AUTO:UPDATED --></code></sub>
+  <sub><code>SCPH-2026</code> &nbsp;&middot;&nbsp; Open to software engineering internships &amp; systems roles &nbsp;&middot;&nbsp; Last synced <code><!-- AUTO:UPDATED -->2026-12-22<!-- /AUTO:UPDATED --></code></sub>
 </p>
