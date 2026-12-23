@@ -55,7 +55,7 @@
   <tr>
     <td width="50%" valign="top">
       <p>
-        <sub><code>SAVE 03 · SYSTEMS</code> &nbsp;&bull;&nbsp; <b><!-- AUTO:STAR:Switch-1-extractor -->2★<!-- /AUTO:STAR:Switch-1-extractor --></b></sub><br/>
+        <sub><code>SAVE 03 · SYSTEMS</code> &nbsp;&bull;&nbsp; <b><!-- AUTO:STAR:Switch-1-extractor -->3★<!-- /AUTO:STAR:Switch-1-extractor --></b></sub><br/>
         <b><a href="https://github.com/SPIN0ZAi/Switch-1-extractor">Switch-1-extractor</a></b>
       </p>
       <p>High-performance Windows tool for inspecting, decrypting, and extracting Switch 1 archives (<code>NSP</code>, <code>NSZ</code>, <code>XCI</code>, <code>XCZ</code>, <code>NCA</code>) with BKTR delta merging.</p>
@@ -124,5 +124,5 @@
 </p>
 
 <p align="center">
-  <sub><code>SCPH-2026</code> &nbsp;&middot;&nbsp; Open to software engineering internships &amp; systems roles &nbsp;&middot;&nbsp; Last synced <code><!-- AUTO:UPDATED -->2026-12-22<!-- /AUTO:UPDATED --></code></sub>
+  <sub><code>SCPH-2026</code> &nbsp;&middot;&nbsp; Open to software engineering internships &amp; systems roles &nbsp;&middot;&nbsp; Last synced <code><!-- AUTO:UPDATED -->2026-12-23<!-- /AUTO:UPDATED --></code></sub>
 </p>
