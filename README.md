@@ -124,5 +124,5 @@
 </p>
 
 <p align="center">
-  <sub><code>SCPH-2026</code> &nbsp;&middot;&nbsp; Open to software engineering internships &amp; systems roles &nbsp;&middot;&nbsp; Last synced <code><!-- AUTO:UPDATED -->2026-12-25<!-- /AUTO:UPDATED --></code></sub>
+  <sub><code>SCPH-2026</code> &nbsp;&middot;&nbsp; Open to software engineering internships &amp; systems roles &nbsp;&middot;&nbsp; Last synced <code><!-- AUTO:UPDATED -->2026-12-26<!-- /AUTO:UPDATED --></code></sub>
 </p>
