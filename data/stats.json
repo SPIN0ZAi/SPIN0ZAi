@@ -1,16 +1,16 @@
 {
   "username": "SPIN0ZAi",
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "public_original_repos": 40,
   "public_total_repos": 55,
-  "public_stars": 106,
+  "public_stars": 108,
   "public_forks": 3,
   "followers": 8,
-  "contributions_1y": 803,
-  "contributions_1y_incl_private": 882,
-  "active_days_1y": 109,
+  "contributions_1y": 807,
+  "contributions_1y_incl_private": 892,
+  "active_days_1y": 110,
   "longest_streak": 19,
-  "current_streak": 6,
+  "current_streak": 7,
   "max_day": 43,
   "languages": [
     {
@@ -45,7 +45,7 @@
     }
   ],
   "repo_stars": {
-    "nup-extractor": 92,
+    "nup-extractor": 94,
     "FrameVault": 1,
     "Switch-1-extractor": 3,
     "Cognitia": 1,
@@ -105,47 +105,10 @@
     },
     {
       "month": "2026-12",
-      "count": 159
+      "count": 169
     }
   ],
   "weeks": [
-    [
-      {
-        "date": "2025-12-21",
-        "count": 0,
-        "weekday": 0
-      },
-      {
-        "date": "2025-12-22",
-        "count": 0,
-        "weekday": 1
-      },
-      {
-        "date": "2025-12-23",
-        "count": 0,
-        "weekday": 2
-      },
-      {
-        "date": "2025-12-24",
-        "count": 0,
-        "weekday": 3
-      },
-      {
-        "date": "2025-12-25",
-        "count": 0,
-        "weekday": 4
-      },
-      {
-        "date": "2025-12-26",
-        "count": 0,
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-27",
-        "count": 0,
-        "weekday": 6
-      }
-    ],
     [
       {
         "date": "2025-12-28",
@@ -2066,8 +2029,15 @@
       },
       {
         "date": "2026-12-26",
-        "count": 10,
+        "count": 19,
         "weekday": 6
+      }
+    ],
+    [
+      {
+        "date": "2026-12-27",
+        "count": 1,
+        "weekday": 0
       }
     ]
   ]
