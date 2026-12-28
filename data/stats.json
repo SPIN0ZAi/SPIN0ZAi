@@ -1,51 +1,51 @@
 {
   "username": "SPIN0ZAi",
-  "updated_at": "2026-12-27",
-  "public_original_repos": 40,
-  "public_total_repos": 55,
-  "public_stars": 108,
+  "updated_at": "2026-12-28",
+  "public_original_repos": 41,
+  "public_total_repos": 56,
+  "public_stars": 112,
   "public_forks": 3,
-  "followers": 8,
-  "contributions_1y": 807,
-  "contributions_1y_incl_private": 892,
-  "active_days_1y": 110,
+  "followers": 10,
+  "contributions_1y": 823,
+  "contributions_1y_incl_private": 916,
+  "active_days_1y": 111,
   "longest_streak": 19,
-  "current_streak": 7,
+  "current_streak": 8,
   "max_day": 43,
   "languages": [
     {
       "name": "TypeScript",
       "bytes": 5178228,
-      "pct": 57.5
+      "pct": 53.8
     },
     {
       "name": "Python",
       "bytes": 2214748,
-      "pct": 24.6
+      "pct": 23.0
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 780779,
+      "pct": 8.1
     },
     {
       "name": "Rust",
       "bytes": 639544,
-      "pct": 7.1
+      "pct": 6.6
     },
     {
       "name": "C#",
       "bytes": 440557,
-      "pct": 4.9
-    },
-    {
-      "name": "Assembly",
-      "bytes": 300726,
-      "pct": 3.3
+      "pct": 4.6
     },
     {
       "name": "Other",
-      "bytes": 230559,
-      "pct": 2.6
+      "bytes": 371899,
+      "pct": 3.9
     }
   ],
   "repo_stars": {
-    "nup-extractor": 94,
+    "nup-extractor": 95,
     "FrameVault": 1,
     "Switch-1-extractor": 3,
     "Cognitia": 1,
@@ -105,7 +105,7 @@
     },
     {
       "month": "2026-12",
-      "count": 169
+      "count": 193
     }
   ],
   "weeks": [
@@ -2029,15 +2029,20 @@
       },
       {
         "date": "2026-12-26",
-        "count": 19,
+        "count": 20,
         "weekday": 6
       }
     ],
     [
       {
         "date": "2026-12-27",
-        "count": 1,
+        "count": 17,
         "weekday": 0
+      },
+      {
+        "date": "2026-12-28",
+        "count": 7,
+        "weekday": 1
       }
     ]
   ]
