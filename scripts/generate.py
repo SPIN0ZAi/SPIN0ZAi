@@ -33,6 +33,7 @@ STATS_PATH = DATA_DIR / "stats.json"
 # Tracked public projects whose star counts auto-sync in README.md
 TRACKED_REPOS = [
     "nup-extractor",
+    "glowing-lilies",
     "FrameVault",
     "Switch-1-extractor",
     "Cognitia",
@@ -40,10 +41,8 @@ TRACKED_REPOS = [
     "EmuPresence-Rich-Presence-for-Discord",
     "preplab-distribuidos",
     "PDF-Toolkit---Free-PDF-Image-Tools",
-    "One-Tap---Advanced-Discord-JTC-Bot",
-    "assembly-pixel-renderer",
-    "Task-Scheduling-Simulation",
     "ProyectoFinalDistribuidos",
+    "learn-riscv-assembly",
 ]
 
 # Exclude non-programming / markup / notebook files from the engineering stack bar
