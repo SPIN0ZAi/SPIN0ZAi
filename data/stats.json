@@ -1,51 +1,52 @@
 {
   "username": "SPIN0ZAi",
   "updated_at": "2026-12-29",
-  "public_original_repos": 41,
-  "public_total_repos": 56,
-  "public_stars": 112,
-  "public_forks": 3,
+  "public_original_repos": 15,
+  "public_total_repos": 27,
+  "public_stars": 110,
+  "public_forks": 2,
   "followers": 10,
-  "contributions_1y": 824,
-  "contributions_1y_incl_private": 921,
-  "active_days_1y": 111,
+  "contributions_1y": 791,
+  "contributions_1y_incl_private": 925,
+  "active_days_1y": 110,
   "longest_streak": 19,
-  "current_streak": 8,
+  "current_streak": 9,
   "max_day": 43,
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 5178228,
-      "pct": 53.8
+      "bytes": 5042746,
+      "pct": 57.1
     },
     {
       "name": "Python",
-      "bytes": 2214748,
-      "pct": 23.0
+      "bytes": 1744037,
+      "pct": 19.8
     },
     {
       "name": "JavaScript",
       "bytes": 780779,
-      "pct": 8.1
+      "pct": 8.8
     },
     {
       "name": "Rust",
       "bytes": 639544,
-      "pct": 6.6
+      "pct": 7.2
     },
     {
       "name": "C#",
-      "bytes": 440557,
-      "pct": 4.6
+      "bytes": 419722,
+      "pct": 4.8
     },
     {
       "name": "Other",
-      "bytes": 371899,
-      "pct": 3.9
+      "bytes": 197637,
+      "pct": 2.2
     }
   ],
   "repo_stars": {
     "nup-extractor": 95,
+    "glowing-lilies": 3,
     "FrameVault": 1,
     "Switch-1-extractor": 3,
     "Cognitia": 1,
@@ -53,10 +54,8 @@
     "EmuPresence-Rich-Presence-for-Discord": 1,
     "preplab-distribuidos": 0,
     "PDF-Toolkit---Free-PDF-Image-Tools": 0,
-    "One-Tap---Advanced-Discord-JTC-Bot": 1,
-    "assembly-pixel-renderer": 0,
-    "Task-Scheduling-Simulation": 0,
-    "ProyectoFinalDistribuidos": 0
+    "ProyectoFinalDistribuidos": 0,
+    "learn-riscv-assembly": 0
   },
   "monthly_activity": [
     {
@@ -73,11 +72,11 @@
     },
     {
       "month": "2026-04",
-      "count": 38
+      "count": 37
     },
     {
       "month": "2026-05",
-      "count": 2
+      "count": 0
     },
     {
       "month": "2026-06",
@@ -97,15 +96,15 @@
     },
     {
       "month": "2026-10",
-      "count": 161
+      "count": 159
     },
     {
       "month": "2026-11",
-      "count": 247
+      "count": 246
     },
     {
       "month": "2026-12",
-      "count": 198
+      "count": 208
     }
   ],
   "weeks": [
@@ -645,7 +644,7 @@
       },
       {
         "date": "2026-04-08",
-        "count": 11,
+        "count": 10,
         "weekday": 3
       },
       {
@@ -857,7 +856,7 @@
       },
       {
         "date": "2026-05-18",
-        "count": 1,
+        "count": 0,
         "weekday": 1
       },
       {
@@ -882,7 +881,7 @@
       },
       {
         "date": "2026-05-23",
-        "count": 1,
+        "count": 0,
         "weekday": 6
       }
     ],
@@ -1644,7 +1643,7 @@
       },
       {
         "date": "2026-10-14",
-        "count": 9,
+        "count": 8,
         "weekday": 3
       },
       {
@@ -1713,7 +1712,7 @@
       },
       {
         "date": "2026-10-27",
-        "count": 10,
+        "count": 9,
         "weekday": 2
       },
       {
@@ -1861,7 +1860,7 @@
       },
       {
         "date": "2026-11-24",
-        "count": 11,
+        "count": 10,
         "weekday": 2
       },
       {
@@ -2046,7 +2045,7 @@
       },
       {
         "date": "2026-12-29",
-        "count": 0,
+        "count": 10,
         "weekday": 2
       }
     ]
