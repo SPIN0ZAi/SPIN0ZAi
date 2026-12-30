@@ -1,54 +1,54 @@
 {
   "username": "SPIN0ZAi",
-  "updated_at": "2026-12-29",
-  "public_original_repos": 15,
-  "public_total_repos": 27,
+  "updated_at": "2026-12-30",
+  "public_original_repos": 14,
+  "public_total_repos": 26,
   "public_stars": 110,
   "public_forks": 2,
   "followers": 10,
-  "contributions_1y": 791,
-  "contributions_1y_incl_private": 925,
-  "active_days_1y": 110,
+  "contributions_1y": 840,
+  "contributions_1y_incl_private": 979,
+  "active_days_1y": 111,
   "longest_streak": 19,
-  "current_streak": 9,
+  "current_streak": 10,
   "max_day": 43,
   "languages": [
     {
       "name": "TypeScript",
-      "bytes": 5042746,
-      "pct": 57.1
+      "bytes": 5055558,
+      "pct": 56.7
     },
     {
       "name": "Python",
-      "bytes": 1744037,
-      "pct": 19.8
-    },
-    {
-      "name": "JavaScript",
-      "bytes": 780779,
-      "pct": 8.8
+      "bytes": 1500880,
+      "pct": 16.8
     },
     {
       "name": "Rust",
-      "bytes": 639544,
-      "pct": 7.2
+      "bytes": 1129698,
+      "pct": 12.7
     },
     {
-      "name": "C#",
-      "bytes": 419722,
-      "pct": 4.8
+      "name": "JavaScript",
+      "bytes": 921097,
+      "pct": 10.3
+    },
+    {
+      "name": "Assembly",
+      "bytes": 197637,
+      "pct": 2.2
     },
     {
       "name": "Other",
-      "bytes": 197637,
-      "pct": 2.2
+      "bytes": 117109,
+      "pct": 1.3
     }
   ],
   "repo_stars": {
-    "nup-extractor": 95,
+    "nup-extractor": 94,
     "glowing-lilies": 3,
     "FrameVault": 1,
-    "Switch-1-extractor": 3,
+    "Switch-1-extractor": 4,
     "Cognitia": 1,
     "Data-Structures-Visualizer": 6,
     "EmuPresence-Rich-Presence-for-Discord": 1,
@@ -104,7 +104,7 @@
     },
     {
       "month": "2026-12",
-      "count": 208
+      "count": 262
     }
   ],
   "weeks": [
@@ -1976,7 +1976,7 @@
       },
       {
         "date": "2026-12-16",
-        "count": 24,
+        "count": 22,
         "weekday": 3
       },
       {
@@ -2045,8 +2045,13 @@
       },
       {
         "date": "2026-12-29",
-        "count": 10,
+        "count": 34,
         "weekday": 2
+      },
+      {
+        "date": "2026-12-30",
+        "count": 32,
+        "weekday": 3
       }
     ]
   ]
