@@ -1,47 +1,47 @@
 {
   "username": "SPIN0ZAi",
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "public_original_repos": 14,
   "public_total_repos": 26,
   "public_stars": 113,
   "public_forks": 2,
-  "followers": 10,
-  "contributions_1y": 840,
-  "contributions_1y_incl_private": 981,
-  "active_days_1y": 112,
+  "followers": 11,
+  "contributions_1y": 911,
+  "contributions_1y_incl_private": 1052,
+  "active_days_1y": 113,
   "longest_streak": 19,
-  "current_streak": 11,
-  "max_day": 43,
+  "current_streak": 12,
+  "max_day": 68,
   "languages": [
     {
       "name": "TypeScript",
       "bytes": 5055558,
-      "pct": 56.7
+      "pct": 52.2
+    },
+    {
+      "name": "JavaScript",
+      "bytes": 1587367,
+      "pct": 16.4
     },
     {
       "name": "Python",
       "bytes": 1500880,
-      "pct": 16.8
+      "pct": 15.5
     },
     {
       "name": "Rust",
-      "bytes": 1129698,
-      "pct": 12.7
-    },
-    {
-      "name": "JavaScript",
-      "bytes": 921097,
-      "pct": 10.3
+      "bytes": 1218421,
+      "pct": 12.6
     },
     {
       "name": "Assembly",
       "bytes": 197637,
-      "pct": 2.2
+      "pct": 2.0
     },
     {
       "name": "Other",
       "bytes": 117109,
-      "pct": 1.3
+      "pct": 1.2
     }
   ],
   "repo_stars": {
@@ -58,10 +58,6 @@
     "learn-riscv-assembly": 0
   },
   "monthly_activity": [
-    {
-      "month": "2026-01",
-      "count": 22
-    },
     {
       "month": "2026-02",
       "count": 17
@@ -104,7 +100,11 @@
     },
     {
       "month": "2026-12",
-      "count": 264
+      "count": 267
+    },
+    {
+      "month": "2027-01",
+      "count": 68
     }
   ],
   "weeks": [
@@ -2055,8 +2055,13 @@
       },
       {
         "date": "2026-12-31",
-        "count": 1,
+        "count": 4,
         "weekday": 4
+      },
+      {
+        "date": "2027-01-01",
+        "count": 68,
+        "weekday": 5
       }
     ]
   ]
